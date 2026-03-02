@@ -3,3 +3,7 @@
 [node name="Node3D" type="Node3D" unique_id=1854640935]
 
 [node name="OrbitalCamera" type="OrbitalCamera" parent="." unique_id=804567202]
+
+[node name="Spotlight" type="Spotlight" parent="." unique_id=721903744]
+
+[node name="TorusKnot" type="TorusKnot" parent="." unique_id=902611418]

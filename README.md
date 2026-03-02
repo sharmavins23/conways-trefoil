@@ -49,7 +49,13 @@ surface topologies.
 
 ## Progress
 
-No progress pictures yet!
+The following are a few snapshots of the project as I progressed.
+
+| Image                      | Notes                                                                                                                                                                                                                                                   |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ![img](img/progress01.png) | The first thing I did was create a `MultiMeshInstance3D` to quickly and efficiently render the new points. I spent a decent amount of time playing with differing parameterizations. This image is of 100 points spread across the (2,3)-torus knot.    |
+| ![img](img/progress02.png) | With higher-order knot topologies, increasing point count is a requirement for visibility. This is the (2,9)-torus knot, with 10,000 points being rendered (all on the CPU).                                                                            |
+| ![img](img/progress03.png) | Out of curiosity, I attempted to stress out my CPU by adding spotlights (so, light computations and shadow computations), as well as increasing the point count to 100,000. This is the (4,5)-torus knot running at a movie-quality 24 FPS as a result. |
 
 ## Features
 

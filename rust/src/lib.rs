@@ -2,6 +2,8 @@ use godot::prelude::{ExtensionLibrary, gdextension};
 
 mod keyboard_input_handler;
 mod orbital_camera;
+mod spotlight;
+mod torus_knot;
 
 // ===== Definitions ===========================================================
 
