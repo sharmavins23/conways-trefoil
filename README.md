@@ -12,18 +12,22 @@ that the parametric equations for a
 [Trefoil knot](https://en.wikipedia.org/wiki/Trefoil_knot) were as follows:
 
 ```math
+\begin{align}
 x = \sin t + 2 \sin 2t \\
 y = \cos t - 2 \cos 2t \\
 z = -\sin 3t
+\end{align}
 ```
 
 Additionally, there are parametric equations for the (2-3)-torus knot, which is
 (equivalently) a Trefoil knot:
 
 ```math
+\begin{align}
 x = (2 + \cos 3t) \cos 2t \\
 y = (2 + \cos 3t) \sin 2t \\
 z = \sin 3t
+\end{align}
 ```
 
 This is a particular implementation of the more generalized
@@ -31,11 +35,13 @@ This is a particular implementation of the more generalized
 equations are as follows:
 
 ```math
+\begin{align}
 x = r \cos (p\phi) \\
 y = r \sin (p\phi) \\
 z = - \sin (q\phi) \\
 r = \cos (q\phi) \\
 \forall \phi \in (0, 2\pi)
+\end{align}
 ```
 
 As such, this project implements Conway's Game of Life on parametrized knot
