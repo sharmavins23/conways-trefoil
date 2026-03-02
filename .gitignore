@@ -1,0 +1,10 @@
+# Editor
+.vscode
+
+# Godot
+godot/.godot
+godot/addons
+godot/android
+
+# Rust
+rust/target
