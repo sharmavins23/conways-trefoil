@@ -5,7 +5,4 @@
 [node name="OrbitalCamera" type="OrbitalCamera" parent="." unique_id=149704160]
 transform = Transform3D(1, -1.9106855e-15, -4.371139e-08, 0, 1, -4.371139e-08, 4.371139e-08, 4.371139e-08, 1, -8.742278e-08, -8.742278e-08, 2)
 
-[node name="Spotlight" type="Spotlight" parent="." unique_id=419537397]
-visible = false
-
 [node name="TorusKnot" type="TorusKnot" parent="." unique_id=1472714931]
