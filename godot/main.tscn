@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://o0lrsutyuwoc"]
 
+[sub_resource type="Environment" id="Environment_7dm0k"]
+
 [node name="RootNode" type="Node3D" unique_id=1854640935]
 
+[node name="BackgroundEnvironment" type="BackgroundEnvironment" parent="." unique_id=1565343230]
+
 [node name="OrbitalCamera" type="OrbitalCamera" parent="." unique_id=149704160]
-transform = Transform3D(1, -1.9106855e-15, -4.371139e-08, 0, 1, -4.371139e-08, 4.371139e-08, 4.371139e-08, 1, -8.742278e-08, -8.742278e-08, 2)
+transform = Transform3D(0.99999994, -2.3301532e-09, -4.3649234e-08, 0, 0.99857813, -0.053307686, 4.3711385e-08, 0.05330769, 0.9985781, -8.7298474e-08, -0.10661538, 1.9971563)
 
 [node name="TorusKnot" type="TorusKnot" parent="." unique_id=1472714931]
