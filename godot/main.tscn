@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://o0lrsutyuwoc"]
 
-[node name="Node3D" type="Node3D" unique_id=1854640935]
+[node name="RootNode" type="Node3D" unique_id=1854640935]
 
-[node name="OrbitalCamera" type="OrbitalCamera" parent="." unique_id=804567202]
+[node name="OrbitalCamera" type="OrbitalCamera" parent="." unique_id=149704160]
 
-[node name="Spotlight" type="Spotlight" parent="." unique_id=721903744]
+[node name="Spotlight" type="Spotlight" parent="." unique_id=419537397]
 
-[node name="TorusKnot" type="TorusKnot" parent="." unique_id=902611418]
+[node name="TorusKnot" type="TorusKnot" parent="." unique_id=1472714931]
