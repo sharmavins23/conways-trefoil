@@ -1,0 +1,4 @@
+default_job = "build" # By default, run the `build` job.
+
+[jobs.build]
+command = ["cargo", "build"] # Build the DLLs.

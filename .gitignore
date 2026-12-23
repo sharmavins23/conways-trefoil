@@ -1,10 +1,11 @@
-# Editor
-.vscode
-
-# Godot
+# Build files
 godot/.godot
-godot/addons
 godot/android
-
-# Rust
 rust/target
+
+# Documentation/scratchwork
+scratch
+
+# Editor configuration files
+.git
+.vscode
