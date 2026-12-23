@@ -12,8 +12,7 @@ config_version=5
 
 config/name="conways-trefoil"
 run/main_scene="uid://o0lrsutyuwoc"
-config/features=PackedStringArray("4.6", "Forward Plus")
-config/icon="res://icon.svg"
+config/features=PackedStringArray("4.8", "Forward Plus")
 
 [autoload]
 
@@ -21,7 +20,7 @@ DebugMenu="*uid://cggqb75a8w8r"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/debug_menu/plugin.cfg")
+enabled=PackedStringArray("res://addons/rust_hot_reload/plugin.cfg")
 
 [physics]
 
