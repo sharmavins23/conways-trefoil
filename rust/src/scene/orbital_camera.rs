@@ -1,4 +1,4 @@
-use crate::keyboard_input_handler::KeyboardInputHandler;
+use crate::utils::keyboard_input_handler::KeyboardInputHandler;
 use godot::{
     classes::{Camera3D, ICamera3D},
     obj::WithBaseField,

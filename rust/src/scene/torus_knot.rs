@@ -81,7 +81,7 @@ impl TorusKnot {
 
         // Iterate through all child nodes and free their memory
         for child in child_nodes.iter_shared() {
-            self.base_mut().remove_child(Some(&child));
+            self.base_mut().remove_child(&child);
             child.free(); // Free the child node to prevent memory leaks
         }
 
@@ -156,6 +156,6 @@ impl TorusKnot {
         // Set the `MultiMeshInstance3D` to use the `MultiMesh`
         multi_mesh_instance_3d.set_multimesh(Some(&multi_mesh));
         // Add the `MultiMeshInstance3D` as a child of the current node to render it in the scene
-        self.base_mut().add_child(Some(&multi_mesh_instance_3d));
+        self.base_mut().add_child(&multi_mesh_instance_3d);
     }
 }

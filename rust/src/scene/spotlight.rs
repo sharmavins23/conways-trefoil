@@ -61,13 +61,13 @@ impl INode3D for Spotlight {
             transform.origin = *position * SPOTLIGHT_DISTANCE;
 
             // Make the spotlight look at the origin (Vector3::ZERO)
-            transform = Transform3D::looking_at(&transform, Vector3::ZERO, Vector3::UP, false);
+            transform = transform.looking_at(Vector3::ZERO);
 
             // Apply the transform
             spotlight.set_transform(transform);
 
             // Add the spotlight as a child of the base node
-            self.base_mut().add_child(Some(&spotlight));
+            self.base_mut().add_child(&spotlight);
         });
     }
 }
