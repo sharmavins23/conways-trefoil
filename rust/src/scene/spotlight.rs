@@ -11,7 +11,7 @@ const SPOTLIGHT_DISTANCE: f32 = 10.0;
 
 /// Definition of our [`Spotlight`] struct, which inherits from [`Node3D`].
 #[derive(GodotClass)]
-#[class(base=Node3D)]
+#[class(base=Node3D, tool)]
 pub struct Spotlight {
     #[base]
     pub base: Base<Node3D>,

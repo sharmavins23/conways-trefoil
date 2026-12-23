@@ -19,7 +19,7 @@ const POINT_DIAMETER: f32 = 0.05;
 
 /// Definition of our [`TorusKnot`] struct, which inherits from [`Node3D`].
 #[derive(GodotClass)]
-#[class(base=Node3D)]
+#[class(base=Node3D, tool)]
 struct TorusKnot {
     /// The base [`Node3D`] of our class that the [`TorusKnot`] is built upon.
     #[base]

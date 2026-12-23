@@ -23,7 +23,7 @@ const MOVEMENT_DECAY: f32 = 0.75;
 
 /// Definition of our [`OrbitalCamera`] class, which inherits from [`Camera3D`].
 #[derive(GodotClass)]
-#[class(base=Camera3D)]
+#[class(base=Camera3D, tool)]
 pub struct OrbitalCamera {
     /// The base [`Camera3D`] of our class that the [`OrbitalCamera`] is built upon.
     #[base]
