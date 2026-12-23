@@ -1,7 +1,7 @@
 use godot::{
     classes::{
         INode3D, MultiMesh, MultiMeshInstance3D, Node, SphereMesh, StandardMaterial3D,
-        multi_mesh::TransformFormat,
+        base_material_3d::Feature, multi_mesh::TransformFormat,
     },
     obj::{Gd, NewAlloc, NewGd, WithBaseField},
     prelude::{
@@ -136,7 +136,10 @@ impl TorusKnot {
 
         // Create a `StandardMaterial3D` for the spheres
         let mut standard_material_3d: Gd<StandardMaterial3D> = StandardMaterial3D::new_gd();
-        standard_material_3d.set_albedo(Color::from_rgb(1.0, 0.0, 0.0));
+        standard_material_3d.set_albedo(Color::BLACK);
+        standard_material_3d.set_feature(Feature::EMISSION, true);
+        standard_material_3d.set_emission(Color::from_rgb(1.0, 0.0, 0.0));
+        standard_material_3d.set_emission_energy_multiplier(1.0);
 
         // Set properties for each instance in the `MultiMesh` iteratively
         for (i, point) in self.points.iter_shared().enumerate() {
